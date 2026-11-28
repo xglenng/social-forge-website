@@ -1,7 +1,9 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
-const source = await readFile(new URL('dist/index.html', root), 'utf8');
-const pages = source.replace('href="styles.css"', 'href="dist/styles.css"')
-  .replace('src="demo.js"', 'src="dist/demo.js"');
-await writeFile(new URL('index.html', root), pages);
+for (const page of ['index.html', 'privacy.html', 'terms.html']) {
+  const source = await readFile(new URL('dist/' + page, root), 'utf8');
+  const pages = source.replace('href="styles.css"', 'href="dist/styles.css"')
+    .replace('src="demo.js"', 'src="dist/demo.js"');
+  await writeFile(new URL(page, root), pages);
+}
