@@ -7,17 +7,17 @@ const drafts = [
     label: 'Shot list'
   },
   {
-    date: 'Dec 8', channel: 'Email campaign', glyph: '✉', color: 'email',
+    date: 'Dec 8', channel: 'Facebook Page post', glyph: '◆', color: 'post',
     title: 'A smoother path from inquiry to booking',
     copy: 'Studio owners know the back-and-forth that can follow a simple inquiry. Maia helps gather the details, organize the conversation, and point clients to the next step.',
-    details: 'Subject: Make the first inquiry easier to manage. Preview text: See how Maia helps a studio gather the right details.',
-    label: 'Subject and preview text'
+    details: 'Pair the caption with one graphic showing three steps from an inquiry to a booking.',
+    label: 'Creative direction'
   },
   {
-    date: 'Dec 17', channel: 'Social post', glyph: '◆', color: 'post',
+    date: 'Dec 17', channel: 'TikTok clip', glyph: '▶', color: 'reel',
     title: 'A front desk that fits the way you work',
     copy: 'Every studio handles inquiries a little differently. Maia helps organize messages, estimates, and appointment details so you can stay focused on the work in front of you.',
-    details: 'Pair this with a screenshot of a sample studio inbox. Invite readers to explore the interactive Maia demo.',
+    details: 'Show a short screen recording of a sample studio inbox. End with an invitation to explore the Maia demo.',
     label: 'Creative direction'
   }
 ];
@@ -46,7 +46,7 @@ content.addEventListener('click', event => {
   const draft = drafts[Number(button.dataset.draft)];
   document.getElementById('draft-format').textContent = draft.channel + ' · ' + draft.date;
   document.getElementById('draft-title').textContent = draft.title;
-  document.getElementById('copy-label').textContent = draft.channel === 'Email campaign' ? 'Email copy' : 'Caption';
+  document.getElementById('copy-label').textContent = 'Caption';
   document.getElementById('draft-copy').textContent = draft.copy;
   document.getElementById('details-label').textContent = draft.label;
   document.getElementById('draft-details').textContent = draft.details;
