@@ -125,3 +125,5 @@ dialog h2{font-size:clamp(2rem,5vw,3.1rem);margin:9px 0 13px}
 .pricing-note .button{flex:none}
 @media(max-width:760px){.pricing{padding-block:44px 18px}.pricing-grid{grid-template-columns:1fr}.plan-audience{min-height:0}}
 @media(max-width:470px){.pricing-note{align-items:flex-start;flex-direction:column}}
+
+.plan-annual{font-size:.9rem;color:var(--ink);margin:0}.plan-annual small{display:block;color:var(--muted)}
