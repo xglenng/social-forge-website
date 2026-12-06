@@ -127,3 +127,27 @@ dialog h2{font-size:clamp(2rem,5vw,3.1rem);margin:9px 0 13px}
 @media(max-width:470px){.pricing-note{align-items:flex-start;flex-direction:column}}
 
 .plan-annual{font-size:.9rem;color:var(--ink);margin:0}.plan-annual small{display:block;color:var(--muted)}
+
+.workflow-research-link{display:inline-block;margin-top:18px}
+.competitor-band{background:#eaf1e6;border-block:1px solid var(--line)}
+.competitor-workflow{padding-block:64px}
+.competitor-workflow .section-intro{max-width:680px;margin-bottom:26px}
+.competitor-workflow .section-intro > p:last-child{max-width:58ch;color:var(--muted);margin-top:14px}
+.research-step{margin:0;min-width:0;border:1px solid #cfddcf;border-radius:17px;background:var(--paper);padding:20px;display:grid;align-content:start;gap:16px}
+.research-step figcaption p{max-width:52ch;margin-top:5px;color:var(--muted)}
+.research-step-wide{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);align-items:center}
+.research-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-block:14px 22px}
+.research-examples .research-step{grid-template-rows:auto 1fr}
+.research-shot{position:relative;overflow:hidden;border-radius:11px;border:1px solid var(--line);background:#eef0f3}
+.research-shot img{display:block;max-width:none;height:auto}
+.watchlist-shot{aspect-ratio:2.8}
+.watchlist-shot img{width:132%;margin-top:-20%;margin-left:-3%}
+.results-shot{aspect-ratio:1.04;align-self:end}
+.results-shot img{width:174%;margin-top:-37%;margin-left:-2%}
+.brief-shot{aspect-ratio:1.24;align-self:start}
+.brief-shot img{width:100%}
+@media(max-width:700px){
+  .competitor-workflow{padding-block:44px}
+  .research-step-wide,.research-examples{grid-template-columns:1fr}
+  .research-step{padding:14px}
+}
