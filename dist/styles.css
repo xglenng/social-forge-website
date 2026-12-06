@@ -128,7 +128,12 @@ dialog h2{font-size:clamp(2rem,5vw,3.1rem);margin:9px 0 13px}
 
 .plan-annual{font-size:.9rem;color:var(--ink);margin:0}.plan-annual small{display:block;color:var(--muted)}
 
-.workflow-research-link{display:inline-block;margin-top:18px}
+.workflow-jumps{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px}
+.post-workflow{padding-bottom:64px}
+.post-workflow-steps{display:grid;gap:14px;margin-top:24px}
+.post-workflow-shot img{width:100%}
+.post-preview-shot{aspect-ratio:1.52}
+@media(max-width:700px){.post-workflow{padding-bottom:44px}}
 .competitor-band{background:#eaf1e6;border-block:1px solid var(--line)}
 .competitor-workflow{padding-block:64px}
 .competitor-workflow .section-intro{max-width:680px;margin-bottom:26px}
